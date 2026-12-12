@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Block Blast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <div class="header">
+
+    <!-- BEST SCORE -->
+    <div class="best-score-box">
+        <span>👑 <span id="best-score">0</span></span>
+    </div>
+
+    <!-- CURRENT SCORE -->
+    <div class="score-box">
+        <span id="score">0</span>
+        <h3>Score</h3>
+    </div>
+
+    <!-- SETTINGS -->
+    <div class="settings-wrapper">
+
+        <button id="settings-button" type="button">
+            ⚙️
+        </button>
+
+        <div id="settings-panel" class="settings-panel">
+    <h3>Settings</h3>
+
+    <div class="setting-section">
+        <h4>Sound Effects</h4>
+        <div class="sound-controls">
+            <button id="unmute-button" type="button" disabled>
+                🔊 Unmute
+            </button>
+            <button id="mute-button" type="button">
+                🔇 Mute
+            </button>
+             </div>
+         </div>
+
+            <div class="setting-section">
+             <h4>Background Music</h4>
+              <div class="sound-controls">
+            <button id="music-on-button" type="button" disabled >
+                🎵 Music On
+            </button>
+            <button id="music-off-button" type="button">
+                🔕 Music Off
+            </button>
+         </div>
+         </div>
+
+         <button id="restart-button" type="button">↻ Restart</button>
+        </div>
+
+    </div>
+
+</div>
+
+
+        <div class="board-wrapper">
+
+    <div id="game-board"></div>
+
+    <div id="game-over">
+
+        <div class="game-over-content">
+
+            <h2>GAME OVER</h2>
+
+            <p>Final Score</p>
+
+            <h1 id="final-score">0</h1>
+
+            <button onclick="restartGame()">Play Again</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div id="block-container"></div>
+
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
