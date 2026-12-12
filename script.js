@@ -427,7 +427,7 @@ function displayBlocks(blocks) {
 
         });
 
-        preview.addEventListener("mousedown", (event) => {
+        preview.addEventListener("pointerdown", (event) => {
 
             if (
             document.getElementById("game-over").style.display === "flex"
@@ -577,7 +577,7 @@ function placeBlock(block, startRow, startCol) {
 }
 
 
-document.addEventListener("mousemove", (event) => {
+document.addEventListener("pointermove", (event) => {
 
     if (!isDragging || selectedBlockIndex === null) return;
 
@@ -660,7 +660,7 @@ function showPreview(block, startRow, startCol) {
 
 }
 
-document.addEventListener("mouseup", () => {
+document.addEventListener("pointerup", () => {
 
     if (!isDragging) return;
 
